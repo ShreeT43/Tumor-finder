@@ -1,4 +1,4 @@
-# 🧠 Brain Tumor Detection using Deep Learning
+# 🧠 Brain Tumor Finder using Deep Learning
 
 A CNN-based Brain Tumor Detection system built using Python and TensorFlow/Keras.
 
